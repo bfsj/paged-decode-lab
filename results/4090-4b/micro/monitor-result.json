@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-B",
+    "../benchmark.py"
+  ],
+  "device": 2,
+  "cwd": "/data/optics/JD/SN/triton-paged-XABF0vRI/micro",
+  "start": 1795959190.7601988,
+  "ok": true,
+  "uuid": "GPU-f9c9454d-bdce-8faf-9c99-fe5c87f58e99",
+  "process_group": 1572895,
+  "exit": 0,
+  "end": 1795959228.5314338
+}

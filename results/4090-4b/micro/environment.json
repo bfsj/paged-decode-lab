@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "mask": "GPU-f9c9454d-bdce-8faf-9c99-fe5c87f58e99",
+  "host": "quserver",
+  "python": "3.11.16",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "flash-attn": "2.8.3.post1"
+  }
+}

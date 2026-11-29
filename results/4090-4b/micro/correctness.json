@@ -1,0 +1,374 @@
+[
+  {
+    "dtype": "torch.float16",
+    "lengths": [
+      1,
+      31,
+      32,
+      33
+    ],
+    "shared_prefix": false,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.0005629604779997521,
+        "rms": 6.153811796087245e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.0005629604779997521,
+        "rms": 6.153811796087245e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.0004867030886162027,
+        "rms": 5.053522002438952e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.0004867030886162027,
+        "rms": 5.053522002438952e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.0005629604779997521,
+        "rms": 6.153811796087245e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      }
+    }
+  },
+  {
+    "dtype": "torch.float16",
+    "lengths": [
+      127,
+      128,
+      129
+    ],
+    "shared_prefix": false,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.0002481715653067651,
+        "rms": 3.828652920822534e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.0002481715653067651,
+        "rms": 3.828652920822534e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.0002401096846932349,
+        "rms": 2.917231293953796e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.0002401096846932349,
+        "rms": 2.917231293953796e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.0002481715653067651,
+        "rms": 3.828652920822534e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      }
+    }
+  },
+  {
+    "dtype": "torch.float16",
+    "lengths": [
+      255,
+      256,
+      257,
+      513
+    ],
+    "shared_prefix": false,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.00014273789532454062,
+        "rms": 2.6168130715311507e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.00014273789532454062,
+        "rms": 2.6168130715311507e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.00012176825880710895,
+        "rms": 2.0240076123426257e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.00012176825880710895,
+        "rms": 2.0240076447525386e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.00014273789532454062,
+        "rms": 2.6168130715311507e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      }
+    }
+  },
+  {
+    "dtype": "torch.float16",
+    "lengths": [
+      512,
+      515,
+      1024
+    ],
+    "shared_prefix": true,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.00010379870374288558,
+        "rms": 1.7765761499298023e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.00010379870374288558,
+        "rms": 1.7765761499298023e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.00010379870374288558,
+        "rms": 1.3580918847638838e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.00010379870374288558,
+        "rms": 1.3580916414396957e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.00010379870374288558,
+        "rms": 1.7765761499298023e-05,
+        "atol": 0.002,
+        "rtol": 0.003,
+        "passed": true
+      }
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      1,
+      31,
+      32,
+      33
+    ],
+    "shared_prefix": false,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.004171858453195565,
+        "rms": 0.0004934196768539393,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.004171858453195565,
+        "rms": 0.0004934196768539393,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.0036669607585260167,
+        "rms": 0.0003979344845402725,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.0036669607585260167,
+        "rms": 0.0003979344845402725,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.004171858453195565,
+        "rms": 0.0004934196768539393,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      }
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      127,
+      128,
+      129
+    ],
+    "shared_prefix": false,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.002003004959982402,
+        "rms": 0.0003013016209441821,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.002003004959982402,
+        "rms": 0.0003013016209441821,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.0019032450400175982,
+        "rms": 0.0002324643800264819,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.0019032450400175982,
+        "rms": 0.0002324643800264819,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.002003004959982402,
+        "rms": 0.0003013016209441821,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      }
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      255,
+      256,
+      257,
+      513
+    ],
+    "shared_prefix": false,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.0012344403226587364,
+        "rms": 0.00020651179846072442,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.0012344403226587364,
+        "rms": 0.00020651179846072442,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.000973730023508812,
+        "rms": 0.00016036325869572352,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.000973730023508812,
+        "rms": 0.00016036325699270255,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.0012344403226587364,
+        "rms": 0.00020651179846072442,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      }
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      512,
+      515,
+      1024
+    ],
+    "shared_prefix": true,
+    "errors": {
+      "flash_dense": {
+        "max_abs": 0.0010791088446370778,
+        "rms": 0.000142749460057954,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "flash_paged": {
+        "max_abs": 0.0010791088446370778,
+        "rms": 0.000142749460057954,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_serial": {
+        "max_abs": 0.0008740161553629222,
+        "rms": 0.00010877768808135054,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "triton_split": {
+        "max_abs": 0.0008740161553629222,
+        "rms": 0.00010877768808137174,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      },
+      "gather_flash_dense": {
+        "max_abs": 0.0010791088446370778,
+        "rms": 0.000142749460057954,
+        "atol": 0.012,
+        "rtol": 0.015,
+        "passed": true
+      }
+    }
+  }
+]
