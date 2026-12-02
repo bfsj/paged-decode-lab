@@ -1,0 +1,13 @@
+
+NOTICE: Existing SQLite export found: decode.sqlite
+        It is assumed file was previously exported from: decode.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [decode.sqlite] with [/opt/nvidia/nsight-systems/2023.4.4/host-linux-x64/reports/nvtx_gpu_proj_sum.py]... 
+Range,Style,Total Proj Time (ns),Total Range Time (ns),Range Instances,Proj Avg (ns),Proj Med (ns),Proj Min (ns),Proj Max (ns),Proj StdDev (ns),Total GPU Ops,Avg GPU Ops,Avg Range Lvl,Avg Num Child
+triton_split,PushPop,2747159,2894188,1,2747159.0,2747159.0,2747159,2747159,0.0,48,48.0,0.0,0.0
+gather_flash_dense,PushPop,2585737,2689796,1,2585737.0,2585737.0,2585737,2585737,0.0,96,96.0,0.0,0.0
+triton_serial,PushPop,1443810,1609067,1,1443810.0,1443810.0,1443810,1443810,0.0,24,24.0,0.0,0.0
+flash_dense,PushPop,1299413,1620306,1,1299413.0,1299413.0,1299413,1299413,0.0,48,48.0,0.0,0.0
+flash_paged,PushPop,1282611,1364416,1,1282611.0,1282611.0,1282611,1282611,0.0,48,48.0,0.0,0.0
+

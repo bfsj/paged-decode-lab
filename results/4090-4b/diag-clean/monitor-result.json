@@ -1,0 +1,14 @@
+{
+  "command": [
+    "bash",
+    "../profile_model.sh"
+  ],
+  "device": 2,
+  "cwd": "/data/optics/JD/SN/triton-paged-XABF0vRI/diag-clean",
+  "start": 1795959303.530154,
+  "ok": false,
+  "uuid": "GPU-f9c9454d-bdce-8faf-9c99-fe5c87f58e99",
+  "process_group": 1575681,
+  "reason": "RuntimeError('device busy or foreign/unattributed compute process observed')",
+  "end": 1795959342.3358774
+}

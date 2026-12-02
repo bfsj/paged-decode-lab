@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/data/optics/JD/SN/triton-paged-XABF0vRI/diag-clean/../gpu_watch.py", line 90, in <module>
+    main()
+  File "/data/optics/JD/SN/triton-paged-XABF0vRI/diag-clean/../gpu_watch.py", line 66, in main
+    record()
+  File "/data/optics/JD/SN/triton-paged-XABF0vRI/diag-clean/../gpu_watch.py", line 55, in record
+    raise RuntimeError("device busy or foreign/unattributed compute process observed")
+RuntimeError: device busy or foreign/unattributed compute process observed
+Generated:

@@ -1,0 +1,177 @@
+{
+  "model": {
+    "positions": 32,
+    "triton_layers": 1152,
+    "triton_flash_matches": 32,
+    "triton_full_matches": 32,
+    "flash_full_matches": 32,
+    "max_layer0_abs": 0.0008392342772718386,
+    "min_logit_cosine": 0.9992466568946838
+  },
+  "kineto": {
+    "flash_dense": {
+      "calls": 24,
+      "kernels": 48,
+      "gpu_kernel_sum_per_call_us": 16.468458333333334,
+      "by_kernel": {
+        "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, true, false, true, false>(flash::Flash_fwd_params)": {
+          "count": 24,
+          "median_us": 13.1055,
+          "total_us": 314.111
+        },
+        "void flash::flash_fwd_splitkv_combine_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, 4, 3, true>(flash::Flash_fwd_params)": {
+          "count": 24,
+          "median_us": 3.361,
+          "total_us": 81.132
+        }
+      }
+    },
+    "flash_paged": {
+      "calls": 24,
+      "kernels": 48,
+      "gpu_kernel_sum_per_call_us": 16.726958333333332,
+      "by_kernel": {
+        "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, true, false, true, false>(flash::Flash_fwd_params)": {
+          "count": 24,
+          "median_us": 13.377,
+          "total_us": 320.447
+        },
+        "void flash::flash_fwd_splitkv_combine_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, 4, 3, true>(flash::Flash_fwd_params)": {
+          "count": 24,
+          "median_us": 3.361,
+          "total_us": 81.0
+        }
+      }
+    },
+    "triton_serial": {
+      "calls": 24,
+      "kernels": 24,
+      "gpu_kernel_sum_per_call_us": 48.513708333333334,
+      "by_kernel": {
+        "_attention": {
+          "count": 24,
+          "median_us": 48.485,
+          "total_us": 1164.329
+        }
+      }
+    },
+    "triton_split": {
+      "calls": 24,
+      "kernels": 48,
+      "gpu_kernel_sum_per_call_us": 27.173000000000002,
+      "by_kernel": {
+        "_attention": {
+          "count": 24,
+          "median_us": 25.634,
+          "total_us": 615.443
+        },
+        "_merge": {
+          "count": 24,
+          "median_us": 1.536,
+          "total_us": 36.709
+        }
+      }
+    },
+    "gather_flash_dense": {
+      "calls": 24,
+      "kernels": 96,
+      "gpu_kernel_sum_per_call_us": 40.23820833333333,
+      "by_kernel": {
+        "void at::native::(anonymous namespace)::indexSelectSmallIndex<c10::BFloat16, long, unsigned int, 2, 2, -2>(at::cuda::detail::TensorInfo<c10::BFloat16, unsigned int>, at::cuda::detail::TensorInfo<c10::BFloat16 const, unsigned int>, at::cuda::detail::TensorInfo<long const, unsigned int>, int, int, unsigned int, long)": {
+          "count": 48,
+          "median_us": 11.906,
+          "total_us": 572.1759999999999
+        },
+        "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, true, false, true, false>(flash::Flash_fwd_params)": {
+          "count": 24,
+          "median_us": 13.025,
+          "total_us": 312.54
+        },
+        "void flash::flash_fwd_splitkv_combine_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, 4, 3, true>(flash::Flash_fwd_params)": {
+          "count": 24,
+          "median_us": 3.361,
+          "total_us": 81.001
+        }
+      }
+    }
+  },
+  "nsight": {
+    "flash_dense": {
+      "calls": 24,
+      "kernels": 48,
+      "gpu_kernel_sum_per_call_us": 16.424125,
+      "by_kernel": {
+        "flash_fwd_splitkv_kernel": {
+          "count": 24,
+          "total_ns": 313627
+        },
+        "flash_fwd_splitkv_combine_kernel": {
+          "count": 24,
+          "total_ns": 80552
+        }
+      }
+    },
+    "flash_paged": {
+      "calls": 24,
+      "kernels": 48,
+      "gpu_kernel_sum_per_call_us": 16.608083333333333,
+      "by_kernel": {
+        "flash_fwd_splitkv_kernel": {
+          "count": 24,
+          "total_ns": 318331
+        },
+        "flash_fwd_splitkv_combine_kernel": {
+          "count": 24,
+          "total_ns": 80263
+        }
+      }
+    },
+    "gather_flash_dense": {
+      "calls": 24,
+      "kernels": 96,
+      "gpu_kernel_sum_per_call_us": 40.33295833333333,
+      "by_kernel": {
+        "indexSelectSmallIndex": {
+          "count": 48,
+          "total_ns": 574676
+        },
+        "flash_fwd_splitkv_kernel": {
+          "count": 24,
+          "total_ns": 312925
+        },
+        "flash_fwd_splitkv_combine_kernel": {
+          "count": 24,
+          "total_ns": 80390
+        }
+      }
+    },
+    "triton_serial": {
+      "calls": 24,
+      "kernels": 24,
+      "gpu_kernel_sum_per_call_us": 48.324375,
+      "by_kernel": {
+        "_attention": {
+          "count": 24,
+          "total_ns": 1159785
+        }
+      }
+    },
+    "triton_split": {
+      "calls": 24,
+      "kernels": 48,
+      "gpu_kernel_sum_per_call_us": 27.299916666666668,
+      "by_kernel": {
+        "_attention": {
+          "count": 24,
+          "total_ns": 618553
+        },
+        "_merge": {
+          "count": 24,
+          "total_ns": 36645
+        }
+      }
+    }
+  },
+  "monitor_samples": 45,
+  "max_sample_gap_s": 1.318218469619751
+}

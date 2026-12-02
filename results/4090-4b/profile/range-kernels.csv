@@ -1,0 +1,18 @@
+
+NOTICE: Existing SQLite export found: decode.sqlite
+        It is assumed file was previously exported from: decode.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [decode.sqlite] with [/opt/nvidia/nsight-systems/2023.4.4/host-linux-x64/reports/nvtx_kern_sum.py](base)... 
+NVTX Range,Style,PID,TID,NVTX Inst,Kern Inst,Total Time (ns),Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Kernel Name
+flash_dense,PushPop,1590030,1590030,1,24,313627,13067.8,13057.0,12993,13185,55.6,flash_fwd_splitkv_kernel
+flash_dense,PushPop,1590030,1590030,1,24,80552,3356.3,3360.0,3327,3489,31.9,flash_fwd_splitkv_combine_kernel
+flash_paged,PushPop,1590030,1590030,1,24,318331,13263.8,13249.5,13185,13377,51.7,flash_fwd_splitkv_kernel
+flash_paged,PushPop,1590030,1590030,1,24,80263,3344.3,3344.5,3327,3361,16.4,flash_fwd_splitkv_combine_kernel
+gather_flash_dense,PushPop,1590030,1590030,1,48,574676,11972.4,11969.0,11873,12129,60.3,indexSelectSmallIndex
+gather_flash_dense,PushPop,1590030,1590030,1,24,312925,13038.5,13025.5,12929,13153,58.0,flash_fwd_splitkv_kernel
+gather_flash_dense,PushPop,1590030,1590030,1,24,80390,3349.6,3360.0,3328,3361,15.4,flash_fwd_splitkv_combine_kernel
+triton_serial,PushPop,1590030,1590030,1,24,1159785,48324.4,48309.0,48068,48580,115.9,_attention
+triton_split,PushPop,1590030,1590030,1,24,618553,25773.0,25810.5,25378,26179,203.4,_attention
+triton_split,PushPop,1590030,1590030,1,24,36645,1526.9,1536.0,1504,1537,15.0,_merge
+

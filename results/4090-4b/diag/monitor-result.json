@@ -1,0 +1,15 @@
+{
+  "command": [
+    "bash",
+    "../profile_model.sh"
+  ],
+  "device": 2,
+  "cwd": "/data/optics/JD/SN/triton-paged-XABF0vRI/diag",
+  "start": 1795959263.596545,
+  "ok": false,
+  "uuid": "GPU-f9c9454d-bdce-8faf-9c99-fe5c87f58e99",
+  "process_group": 1574753,
+  "exit": 1,
+  "reason": "RuntimeError('experiment exit 1')",
+  "end": 1795959286.4771147
+}

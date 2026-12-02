@@ -1,0 +1,8 @@
+/home/optics/miniforge3/envs/JD_Pro/lib/python3.11/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-4a5c.qdstrm'
+[1/1] [0%                          ] decode.nsys-rep[1/1] [0%                          ] decode.nsys-rep[1/1] [13%                         ] decode.nsys-rep[1/1] [14%                         ] decode.nsys-rep[1/1] [============54%             ] decode.nsys-rep[1/1] [=======================95%  ] decode.nsys-rep[1/1] [========================100%] decode.nsys-rep[1/1] [========================100%] decode.nsys-rep
+Generated:
+    /data/optics/JD/SN/triton-paged-XABF0vRI/profile/decode.nsys-rep

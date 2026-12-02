@@ -1,0 +1,7 @@
+Generated:
+Traceback (most recent call last):
+  File "/data/optics/JD/SN/triton-paged-XABF0vRI/diag-tree/../profile_watch.py", line 35, in <module>
+    gpu_watch.main()
+  File "/data/optics/JD/SN/triton-paged-XABF0vRI/gpu_watch.py", line 71, in main
+    raise RuntimeError(f"experiment exit {child.returncode}")
+RuntimeError: experiment exit -15
