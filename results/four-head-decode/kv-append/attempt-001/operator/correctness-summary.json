@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "case": "boundaries",
+      "pre_append_lengths": [
+        62,
+        126,
+        254,
+        1022
+      ],
+      "updates": 6,
+      "seed": 613
+    },
+    {
+      "case": "model_start",
+      "pre_append_lengths": [
+        1024,
+        987,
+        950,
+        913
+      ],
+      "updates": 4,
+      "seed": 239
+    }
+  ],
+  "arms": [
+    "flash",
+    "span64",
+    "span128",
+    "span256",
+    "flashappend",
+    "fused64",
+    "fused128",
+    "fused256"
+  ],
+  "total_checks": 80,
+  "failed": [],
+  "atol": 0.012,
+  "rtol": 0.015
+}

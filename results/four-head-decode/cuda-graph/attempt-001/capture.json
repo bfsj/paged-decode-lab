@@ -1,0 +1,246 @@
+[
+  {
+    "backend": "flash",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36,
+    "capture_ms": 31.999839,
+    "init_ms": 100.600815,
+    "before": {
+      "allocated": 9037192704,
+      "reserved": 9477029888,
+      "peak_allocated": 9037192704,
+      "peak_reserved": 9477029888
+    },
+    "after": {
+      "allocated": 9045713408,
+      "reserved": 9076473856,
+      "peak_allocated": 9046248960,
+      "peak_reserved": 9500098560
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140480459719680
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140480459720192
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140480459720704
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140480459721216
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140480459721728
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140480459722240
+      }
+    },
+    "capture_lengths": [
+      1025,
+      988,
+      951,
+      914
+    ],
+    "capture_slots": [
+      1280,
+      731,
+      4022,
+      401
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        0,
+        18,
+        11,
+        1,
+        -1
+      ]
+    ],
+    "scratch": [],
+    "kv_cache_ptr": 140469388443648,
+    "scope": "36-layer model forward and copy to static hidden output; vocab projection/argmax/readback outside"
+  },
+  {
+    "backend": "reuse",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36,
+    "capture_ms": 39.282593,
+    "init_ms": 84.34085,
+    "before": {
+      "allocated": 9045736448,
+      "reserved": 9502195712,
+      "peak_allocated": 9045736448,
+      "peak_reserved": 9502195712
+    },
+    "after": {
+      "allocated": 9054954496,
+      "reserved": 9101639680,
+      "peak_allocated": 9055290368,
+      "peak_reserved": 9525264384
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140480459742720
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140480459743232
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140480459743744
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140480459744256
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140480459744768
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140480459745280
+      }
+    },
+    "capture_lengths": [
+      1025,
+      988,
+      951,
+      914
+    ],
+    "capture_slots": [
+      1280,
+      731,
+      4022,
+      401
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        0,
+        18,
+        11,
+        1,
+        -1
+      ]
+    ],
+    "scratch": [
+      {
+        "key": "(device(type='cuda', index=0), torch.bfloat16, 4, 32, 128, 10)",
+        "data_ptrs": [
+          140469329813504,
+          140469329818624,
+          140469329895424,
+          140469330550784
+        ],
+        "sizes_bytes": [
+          5120,
+          5120,
+          655360,
+          32768
+        ]
+      }
+    ],
+    "kv_cache_ptr": 140469388443648,
+    "scope": "36-layer model forward and copy to static hidden output; vocab projection/argmax/readback outside"
+  }
+]

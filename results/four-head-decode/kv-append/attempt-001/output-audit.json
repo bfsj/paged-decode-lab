@@ -1,0 +1,2230 @@
+{
+  "cohorts": {
+    "anchor": {
+      "input_lengths": [
+        1024,
+        987,
+        950,
+        913
+      ],
+      "arms": {
+        "flash": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 0.0,
+            "max_position": {
+              "step": 1,
+              "request": 0
+            },
+            "first_nonzero_logits": null
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "span64": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 1.09375,
+            "max_position": {
+              "step": 33,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "span128": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 1.21875,
+            "max_position": {
+              "step": 16,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "span256": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 2.046875,
+            "max_position": {
+              "step": 40,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "flashappend": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 0.0,
+            "max_position": {
+              "step": 1,
+              "request": 0
+            },
+            "first_nonzero_logits": null
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "fused64": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 1.09375,
+            "max_position": {
+              "step": 33,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "fused128": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 1.21875,
+            "max_position": {
+              "step": 16,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "fused256": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 2.046875,
+            "max_position": {
+              "step": 40,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        }
+      }
+    },
+    "adjacent": {
+      "input_lengths": [
+        1088,
+        1008,
+        973,
+        936
+      ],
+      "arms": {
+        "flash": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 0.0,
+            "max_position": {
+              "step": 1,
+              "request": 0
+            },
+            "first_nonzero_logits": null
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "span64": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 2.5390625,
+            "max_position": {
+              "step": 33,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "span128": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 6.0,
+            "max_position": {
+              "step": 57,
+              "request": 2
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "span256": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 3.03125,
+            "max_position": {
+              "step": 40,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "flashappend": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 0.0,
+            "max_position": {
+              "step": 1,
+              "request": 0
+            },
+            "first_nonzero_logits": null
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "fused64": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 2.5390625,
+            "max_position": {
+              "step": 33,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "fused128": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 6.0,
+            "max_position": {
+              "step": 57,
+              "request": 2
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        },
+        "fused256": {
+          "fixed": {
+            "top1_matches": 256,
+            "total": 256,
+            "mismatches": [],
+            "max_abs_logits": 3.03125,
+            "max_position": {
+              "step": 40,
+              "request": 0
+            },
+            "first_nonzero_logits": {
+              "step": 1,
+              "request": 0
+            }
+          },
+          "free_vs_flash": {
+            "sequence_matches": 32,
+            "total": 32,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "repeat_vs_trial1": {
+            "sequence_matches": 28,
+            "total": 28,
+            "first_by_trial_and_request": {
+              "1": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "2": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "3": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "4": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "5": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "6": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "7": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "8": [
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          },
+          "kv": {
+            "checks": 64,
+            "layers": 36,
+            "target_rows_per_layer": 4,
+            "bf16_elements_per_step_per_graph": 294912,
+            "ordinary_plus_witness_guard_checks": 128,
+            "guard_failures": 0,
+            "failed_steps": []
+          }
+        }
+      }
+    }
+  },
+  "synthetic": {
+    "flash": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    },
+    "span64": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    },
+    "span128": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    },
+    "span256": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    },
+    "flashappend": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    },
+    "fused64": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    },
+    "fused128": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    },
+    "fused256": {
+      "checks": 10,
+      "failed": [],
+      "max_abs_fp64": 0.00771029729967454,
+      "outside_tolerance_elements": 0,
+      "target_compared_bytes": 163840,
+      "non_target_compared_bytes": 251494400,
+      "target_bf16_mismatches": 0,
+      "non_target_bf16_mismatches": 0,
+      "non_target_slots_checked_counting_repeats": 61400
+    }
+  }
+}

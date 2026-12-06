@@ -1,0 +1,906 @@
+[
+  {
+    "backend": "flash",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 36.672999,
+    "init_ms": 59.401461,
+    "before": {
+      "allocated": 9173507584,
+      "reserved": 10146021376,
+      "peak_allocated": 9173507584,
+      "peak_reserved": 10146021376
+    },
+    "after": {
+      "allocated": 9182028288,
+      "reserved": 9412018176,
+      "peak_allocated": 9182563840,
+      "peak_reserved": 10169090048
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141754880
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141755392
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141755904
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141756416
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141756928
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141757440
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  },
+  {
+    "backend": "span64",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 30.752792,
+    "init_ms": 54.924815,
+    "before": {
+      "allocated": 9182051328,
+      "reserved": 9850322944,
+      "peak_allocated": 9182051328,
+      "peak_reserved": 9850322944
+    },
+    "after": {
+      "allocated": 9191934976,
+      "reserved": 9437184000,
+      "peak_allocated": 9192270848,
+      "peak_reserved": 9873391616
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141777920
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141778432
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141778944
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141779456
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141779968
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141780480
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  },
+  {
+    "backend": "span128",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 30.37928,
+    "init_ms": 54.221907,
+    "before": {
+      "allocated": 9191958016,
+      "reserved": 9875488768,
+      "peak_allocated": 9191958016,
+      "peak_reserved": 9875488768
+    },
+    "after": {
+      "allocated": 9201176064,
+      "reserved": 9462349824,
+      "peak_allocated": 9201511936,
+      "peak_reserved": 9898557440
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141800960
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141801472
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141801984
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141802496
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141803008
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141803520
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  },
+  {
+    "backend": "span256",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 32.018041,
+    "init_ms": 55.989209,
+    "before": {
+      "allocated": 9201199104,
+      "reserved": 9900654592,
+      "peak_allocated": 9201199104,
+      "peak_reserved": 9900654592
+    },
+    "after": {
+      "allocated": 9210084352,
+      "reserved": 9487515648,
+      "peak_allocated": 9210420224,
+      "peak_reserved": 9923723264
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141824000
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141824512
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141825024
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141825536
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141826048
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141826560
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  },
+  {
+    "backend": "flashappend",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 29.167195,
+    "init_ms": 50.494919,
+    "before": {
+      "allocated": 9210107392,
+      "reserved": 9925820416,
+      "peak_allocated": 9210107392,
+      "peak_reserved": 9925820416
+    },
+    "after": {
+      "allocated": 9218627072,
+      "reserved": 9510584320,
+      "peak_allocated": 9219163136,
+      "peak_reserved": 9948889088
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141847040
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141847552
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141848064
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141848576
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141849088
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141849600
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  },
+  {
+    "backend": "fused64",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 29.51876,
+    "init_ms": 52.744695,
+    "before": {
+      "allocated": 9218650112,
+      "reserved": 9948889088,
+      "peak_allocated": 9218650112,
+      "peak_reserved": 9948889088
+    },
+    "after": {
+      "allocated": 9228533760,
+      "reserved": 9535750144,
+      "peak_allocated": 9228869632,
+      "peak_reserved": 9971957760
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141870080
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141870592
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141871104
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141871616
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141872128
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141872640
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  },
+  {
+    "backend": "fused128",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 29.103075,
+    "init_ms": 51.512377,
+    "before": {
+      "allocated": 9228556800,
+      "reserved": 9974054912,
+      "peak_allocated": 9228556800,
+      "peak_reserved": 9974054912
+    },
+    "after": {
+      "allocated": 9237774848,
+      "reserved": 9560915968,
+      "peak_allocated": 9238110720,
+      "peak_reserved": 9997123584
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141893120
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141893632
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141894144
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141894656
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141895168
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141895680
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  },
+  {
+    "backend": "fused256",
+    "table_width": 5,
+    "buckets": [
+      4
+    ],
+    "witness": false,
+    "capture_ms": 31.981759,
+    "init_ms": 57.415877,
+    "before": {
+      "allocated": 9237797888,
+      "reserved": 9999220736,
+      "peak_allocated": 9237797888,
+      "peak_reserved": 9999220736
+    },
+    "after": {
+      "allocated": 9246683136,
+      "reserved": 9586081792,
+      "peak_allocated": 9247019008,
+      "peak_reserved": 10022289408
+    },
+    "buffers": {
+      "input_ids": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141916160
+      },
+      "positions": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int64",
+        "ptr": 140685141916672
+      },
+      "slot_mapping": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141917184
+      },
+      "context_lens": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141917696
+      },
+      "block_tables": {
+        "shape": [
+          4,
+          5
+        ],
+        "dtype": "torch.int32",
+        "ptr": 140685141918208
+      },
+      "outputs": {
+        "shape": [
+          4,
+          2560
+        ],
+        "dtype": "torch.bfloat16",
+        "ptr": 140685141918720
+      }
+    },
+    "capture_lengths": [
+      1089,
+      1009,
+      974,
+      937
+    ],
+    "capture_slots": [
+      1344,
+      752,
+      4045,
+      5288
+    ],
+    "capture_pages": [
+      [
+        8,
+        17,
+        19,
+        22,
+        5
+      ],
+      [
+        7,
+        9,
+        14,
+        2,
+        -1
+      ],
+      [
+        12,
+        21,
+        16,
+        15,
+        -1
+      ],
+      [
+        18,
+        11,
+        1,
+        20,
+        -1
+      ]
+    ],
+    "kv_cache_ptr": 140674909339648,
+    "warm_layer_calls": 36,
+    "capture_layer_calls": 36
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "chosen_span": 256,
+  "anchor_separate_median_decode_ms": {
+    "64": 678.7722765,
+    "128": 675.580663,
+    "256": 674.3176355
+  },
+  "selection_rule": "lowest 8-round median cumulative decode wall time on anchor separate-write arms; tie order 128,64,256",
+  "frozen_unix": 1796405083.6681252
+}

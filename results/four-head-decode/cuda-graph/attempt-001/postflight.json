@@ -1,0 +1,24 @@
+{
+  "eager_scratch": [
+    {
+      "key": "(device(type='cuda', index=0), torch.bfloat16, 4, 32, 128, 10)",
+      "data_ptrs": [
+        140480459817472,
+        140480459822592,
+        140480459974144,
+        140480459900416
+      ],
+      "sizes_bytes": [
+        5120,
+        5120,
+        655360,
+        32768
+      ]
+    }
+  ],
+  "graph_pointers_verified": true,
+  "graph_replays": {
+    "flash": 704,
+    "reuse": 704
+  }
+}

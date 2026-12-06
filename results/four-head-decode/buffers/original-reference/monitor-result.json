@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "/data/optics/JD/SN/dot-model-beam-987FEznB/measure.py",
+    "--model",
+    "/data/optics/JD/SN/models/Qwen3-4B"
+  ],
+  "device": 0,
+  "cwd": "/data/optics/JD/SN/dot-model-beam-987FEznB/attempt-001",
+  "start": 1796398533.6690774,
+  "ok": true,
+  "uuid": "GPU-4a162cf8-b89c-c762-3ead-a0646cf6b020",
+  "process_group": 2806901,
+  "exit": 0,
+  "end": 1796398657.6299675
+}

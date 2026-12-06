@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "/data/optics/JD/SN/dot-graph-dZyGnWwH/run_four.py",
+    "--model",
+    "/data/optics/JD/SN/models/Qwen3-4B",
+    "--prompts",
+    "/data/optics/JD/SN/dot-graph-dZyGnWwH/independent-prompts.json"
+  ],
+  "device": 1,
+  "cwd": "/data/optics/JD/SN/dot-graph-dZyGnWwH/attempt-001",
+  "start": 1796404235.790936,
+  "ok": true,
+  "uuid": "GPU-525e2e74-7f40-caf7-ad9f-bf067ed324b4",
+  "process_group": 2825985,
+  "exit": 0,
+  "end": 1796404326.757162
+}

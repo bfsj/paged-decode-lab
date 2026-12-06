@@ -1,0 +1,2004 @@
+{
+  "monitor": {
+    "gpu_uuid": "GPU-525e2e74-7f40-caf7-ad9f-bf067ed324b4",
+    "device": 1,
+    "idle_samples": 15,
+    "run_samples": 66,
+    "max_sample_gap_s": 1.2178070545196533,
+    "run_samples_observing_own_process": 60,
+    "external_process_samples": 0
+  },
+  "environment": {
+    "model": "/data/optics/JD/SN/models/Qwen3-4B",
+    "dtype": "torch.bfloat16",
+    "gpu_name": "NVIDIA GeForce RTX 4090",
+    "package_versions": {
+      "torch": "2.11.0+cu128",
+      "triton": "3.6.0",
+      "flash-attn": "2.8.3.post1",
+      "transformers": "4.57.6"
+    }
+  },
+  "prompt_lengths": [
+    1024,
+    987,
+    950,
+    913
+  ],
+  "prompt_digest": "5ee457943b2184a8226cbbb464f8a7fca3b8e32f7a84414510207f603103fb10",
+  "device_captures": {
+    "flash": {
+      "buckets": [
+        4
+      ],
+      "table_width": 5,
+      "warm_layer_calls": 36,
+      "capture_layer_calls": 36,
+      "init_ms": 100.600815,
+      "capture_ms": 31.999839,
+      "before": {
+        "allocated": 9037192704,
+        "reserved": 9477029888,
+        "peak_allocated": 9037192704,
+        "peak_reserved": 9477029888
+      },
+      "after": {
+        "allocated": 9045713408,
+        "reserved": 9076473856,
+        "peak_allocated": 9046248960,
+        "peak_reserved": 9500098560
+      },
+      "delta_live_allocated_bytes": 8520704,
+      "delta_reserved_bytes": -400556032
+    },
+    "reuse": {
+      "buckets": [
+        4
+      ],
+      "table_width": 5,
+      "warm_layer_calls": 36,
+      "capture_layer_calls": 36,
+      "init_ms": 84.34085,
+      "capture_ms": 39.282593,
+      "before": {
+        "allocated": 9045736448,
+        "reserved": 9502195712,
+        "peak_allocated": 9045736448,
+        "peak_reserved": 9502195712
+      },
+      "after": {
+        "allocated": 9054954496,
+        "reserved": 9101639680,
+        "peak_allocated": 9055290368,
+        "peak_reserved": 9525264384
+      },
+      "delta_live_allocated_bytes": 9218048,
+      "delta_reserved_bytes": -400556032
+    }
+  },
+  "timing_order": [
+    [
+      "flash_eager",
+      "flash_graph",
+      "reuse_graph",
+      "reuse_eager"
+    ],
+    [
+      "flash_graph",
+      "reuse_eager",
+      "flash_eager",
+      "reuse_graph"
+    ],
+    [
+      "reuse_eager",
+      "reuse_graph",
+      "flash_graph",
+      "flash_eager"
+    ],
+    [
+      "reuse_graph",
+      "flash_eager",
+      "reuse_eager",
+      "flash_graph"
+    ],
+    [
+      "reuse_eager",
+      "reuse_graph",
+      "flash_graph",
+      "flash_eager"
+    ],
+    [
+      "flash_eager",
+      "flash_graph",
+      "reuse_graph",
+      "reuse_eager"
+    ],
+    [
+      "reuse_graph",
+      "flash_eager",
+      "reuse_eager",
+      "flash_graph"
+    ],
+    [
+      "flash_graph",
+      "reuse_eager",
+      "flash_eager",
+      "reuse_graph"
+    ]
+  ],
+  "per_round": {
+    "1": {
+      "flash_eager": {
+        "decode_ms": 1525.947672,
+        "batch_step_ms": 23.842932375,
+        "tok_s": 167.76459946655365
+      },
+      "flash_graph": {
+        "decode_ms": 683.46893,
+        "batch_step_ms": 10.67920203125,
+        "tok_s": 374.55982088315267
+      },
+      "reuse_eager": {
+        "decode_ms": 1514.78021,
+        "batch_step_ms": 23.66844078125,
+        "tok_s": 169.0014157235392
+      },
+      "reuse_graph": {
+        "decode_ms": 675.694968,
+        "batch_step_ms": 10.557733875,
+        "tok_s": 378.8691822846311
+      }
+    },
+    "2": {
+      "flash_eager": {
+        "decode_ms": 1460.933798,
+        "batch_step_ms": 22.82709059375,
+        "tok_s": 175.23039055599972
+      },
+      "flash_graph": {
+        "decode_ms": 685.017628,
+        "batch_step_ms": 10.7034004375,
+        "tok_s": 373.7130104920453
+      },
+      "reuse_eager": {
+        "decode_ms": 1564.022939,
+        "batch_step_ms": 24.437858421875,
+        "tok_s": 163.68046376844094
+      },
+      "reuse_graph": {
+        "decode_ms": 675.009927,
+        "batch_step_ms": 10.547030109375,
+        "tok_s": 379.2536817017804
+      }
+    },
+    "3": {
+      "flash_eager": {
+        "decode_ms": 1514.943549,
+        "batch_step_ms": 23.670992953125,
+        "tok_s": 168.9831942378204
+      },
+      "flash_graph": {
+        "decode_ms": 683.638052,
+        "batch_step_ms": 10.6818445625,
+        "tok_s": 374.46716029200786
+      },
+      "reuse_eager": {
+        "decode_ms": 1510.834482,
+        "batch_step_ms": 23.60678878125,
+        "tok_s": 169.44278347494057
+      },
+      "reuse_graph": {
+        "decode_ms": 675.370661,
+        "batch_step_ms": 10.552666578125,
+        "tok_s": 379.051111904904
+      }
+    },
+    "4": {
+      "flash_eager": {
+        "decode_ms": 1507.393395,
+        "batch_step_ms": 23.553021796875,
+        "tok_s": 169.82958851295749
+      },
+      "flash_graph": {
+        "decode_ms": 684.382036,
+        "batch_step_ms": 10.6934693125,
+        "tok_s": 374.06008126139653
+      },
+      "reuse_eager": {
+        "decode_ms": 1497.620753,
+        "batch_step_ms": 23.400324265625,
+        "tok_s": 170.93780216866426
+      },
+      "reuse_graph": {
+        "decode_ms": 673.495231,
+        "batch_step_ms": 10.523362984375,
+        "tok_s": 380.1066261744621
+      }
+    },
+    "5": {
+      "flash_eager": {
+        "decode_ms": 1865.619231,
+        "batch_step_ms": 29.150300484375,
+        "tok_s": 137.21985480540965
+      },
+      "flash_graph": {
+        "decode_ms": 683.381495,
+        "batch_step_ms": 10.677835859375,
+        "tok_s": 374.60774380494456
+      },
+      "reuse_eager": {
+        "decode_ms": 1589.025422,
+        "batch_step_ms": 24.82852221875,
+        "tok_s": 161.10503737428564
+      },
+      "reuse_graph": {
+        "decode_ms": 673.266017,
+        "batch_step_ms": 10.519781515625,
+        "tok_s": 380.23603380534206
+      }
+    },
+    "6": {
+      "flash_eager": {
+        "decode_ms": 1849.979096,
+        "batch_step_ms": 28.905923375,
+        "tok_s": 138.37994199692298
+      },
+      "flash_graph": {
+        "decode_ms": 686.062405,
+        "batch_step_ms": 10.719725078125,
+        "tok_s": 373.14389789366174
+      },
+      "reuse_eager": {
+        "decode_ms": 1580.52488,
+        "batch_step_ms": 24.69570125,
+        "tok_s": 161.9715091103153
+      },
+      "reuse_graph": {
+        "decode_ms": 676.729168,
+        "batch_step_ms": 10.57389325,
+        "tok_s": 378.2901818116993
+      }
+    },
+    "7": {
+      "flash_eager": {
+        "decode_ms": 1492.629697,
+        "batch_step_ms": 23.322339015625,
+        "tok_s": 171.50938408536834
+      },
+      "flash_graph": {
+        "decode_ms": 684.403812,
+        "batch_step_ms": 10.6938095625,
+        "tok_s": 374.0481796147564
+      },
+      "reuse_eager": {
+        "decode_ms": 1563.442802,
+        "batch_step_ms": 24.42879378125,
+        "tok_s": 163.74119966046572
+      },
+      "reuse_graph": {
+        "decode_ms": 674.190988,
+        "batch_step_ms": 10.5342341875,
+        "tok_s": 379.7143607027865
+      }
+    },
+    "8": {
+      "flash_eager": {
+        "decode_ms": 1407.697635,
+        "batch_step_ms": 21.995275546875,
+        "tok_s": 181.85723527197658
+      },
+      "flash_graph": {
+        "decode_ms": 683.655033,
+        "batch_step_ms": 10.682109890625,
+        "tok_s": 374.4578590705702
+      },
+      "reuse_eager": {
+        "decode_ms": 1596.802703,
+        "batch_step_ms": 24.950042234375,
+        "tok_s": 160.32036989857224
+      },
+      "reuse_graph": {
+        "decode_ms": 675.45889,
+        "batch_step_ms": 10.55404515625,
+        "tok_s": 379.00159993452746
+      }
+    }
+  },
+  "by_arm": {
+    "flash_eager": {
+      "decode_ms": {
+        "median": 1511.168472,
+        "min": 1407.697635,
+        "max": 1865.619231
+      },
+      "batch_step_ms": {
+        "median": 23.612007375,
+        "min": 21.995275546875,
+        "max": 29.150300484375
+      },
+      "tok_s": {
+        "median": 169.40639137538895,
+        "min": 137.21985480540965,
+        "max": 181.85723527197658
+      }
+    },
+    "flash_graph": {
+      "decode_ms": {
+        "median": 684.0185345,
+        "min": 683.381495,
+        "max": 686.062405
+      },
+      "batch_step_ms": {
+        "median": 10.6877896015625,
+        "min": 10.677835859375,
+        "max": 10.719725078125
+      },
+      "tok_s": {
+        "median": 374.2589701659833,
+        "min": 373.14389789366174,
+        "max": 374.60774380494456
+      }
+    },
+    "reuse_eager": {
+      "decode_ms": {
+        "median": 1563.7328705,
+        "min": 1497.620753,
+        "max": 1596.802703
+      },
+      "batch_step_ms": {
+        "median": 24.4333261015625,
+        "min": 23.400324265625,
+        "max": 24.950042234375
+      },
+      "tok_s": {
+        "median": 163.71083171445332,
+        "min": 160.32036989857224,
+        "max": 170.93780216866426
+      }
+    },
+    "reuse_graph": {
+      "decode_ms": {
+        "median": 675.190294,
+        "min": 673.266017,
+        "max": 676.729168
+      },
+      "batch_step_ms": {
+        "median": 10.54984834375,
+        "min": 10.519781515625,
+        "max": 10.57389325
+      },
+      "tok_s": {
+        "median": 379.1523968033422,
+        "min": 378.2901818116993,
+        "max": 380.23603380534206
+      }
+    }
+  },
+  "paired": {
+    "flash_graph vs flash_eager": {
+      "per_round": {
+        "1": {
+          "delta_decode_ms": -842.478742,
+          "delta_batch_step_ms": -13.16373034375,
+          "delta_tok_s": 206.79522141659902,
+          "speedup": 2.2326511199272803,
+          "throughput_change_pct": 123.26511199272807
+        },
+        "2": {
+          "delta_decode_ms": -775.9161700000001,
+          "delta_batch_step_ms": -12.123690156250001,
+          "delta_tok_s": 198.4826199360456,
+          "speedup": 2.132695186641241,
+          "throughput_change_pct": 113.26951866412406
+        },
+        "3": {
+          "delta_decode_ms": -831.3054970000001,
+          "delta_batch_step_ms": -12.989148390625001,
+          "delta_tok_s": 205.48396605418745,
+          "speedup": 2.216002378112212,
+          "throughput_change_pct": 121.60023781122118
+        },
+        "4": {
+          "delta_decode_ms": -823.0113590000001,
+          "delta_batch_step_ms": -12.859552484375001,
+          "delta_tok_s": 204.23049274843905,
+          "speedup": 2.2025613118226266,
+          "throughput_change_pct": 120.25613118226266
+        },
+        "5": {
+          "delta_decode_ms": -1182.237736,
+          "delta_batch_step_ms": -18.472464625,
+          "delta_tok_s": 237.3878889995349,
+          "speedup": 2.7299820739219753,
+          "throughput_change_pct": 172.99820739219754
+        },
+        "6": {
+          "delta_decode_ms": -1163.916691,
+          "delta_batch_step_ms": -18.186198296875,
+          "delta_tok_s": 234.76395589673876,
+          "speedup": 2.6965172300907523,
+          "throughput_change_pct": 169.65172300907523
+        },
+        "7": {
+          "delta_decode_ms": -808.2258850000001,
+          "delta_batch_step_ms": -12.628529453125001,
+          "delta_tok_s": 202.53879552938807,
+          "speedup": 2.1809196132881854,
+          "throughput_change_pct": 118.09196132881854
+        },
+        "8": {
+          "delta_decode_ms": -724.042602,
+          "delta_batch_step_ms": -11.31316565625,
+          "delta_tok_s": 192.6006237985936,
+          "speedup": 2.059075947737519,
+          "throughput_change_pct": 105.90759477375191
+        }
+      },
+      "summary": {
+        "delta_decode_ms": {
+          "median": -827.1584280000001,
+          "min": -1182.237736,
+          "max": -724.042602
+        },
+        "delta_batch_step_ms": {
+          "median": -12.924350437500001,
+          "min": -18.472464625,
+          "max": -11.31316565625
+        },
+        "delta_tok_s": {
+          "median": 204.85722940131325,
+          "min": 192.6006237985936,
+          "max": 237.3878889995349
+        },
+        "speedup": {
+          "median": 2.2092818449674194,
+          "min": 2.059075947737519,
+          "max": 2.7299820739219753
+        },
+        "throughput_change_pct": {
+          "median": 120.92818449674192,
+          "min": 105.90759477375191,
+          "max": 172.99820739219754
+        }
+      },
+      "faster_rounds": 8,
+      "free_output_by_round": {
+        "1": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "2": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "3": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "4": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "5": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "6": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "7": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "8": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        }
+      }
+    },
+    "reuse_eager vs flash_eager": {
+      "per_round": {
+        "1": {
+          "delta_decode_ms": -11.167462000000114,
+          "delta_batch_step_ms": -0.17449159375000178,
+          "delta_tok_s": 1.2368162569855485,
+          "speedup": 1.0073723315939018,
+          "throughput_change_pct": 0.7372331593901826
+        },
+        "2": {
+          "delta_decode_ms": 103.08914099999993,
+          "delta_batch_step_ms": 1.6107678281249989,
+          "delta_tok_s": -11.549926787558775,
+          "speedup": 0.934087193717304,
+          "throughput_change_pct": -6.591280628269603
+        },
+        "3": {
+          "delta_decode_ms": -4.1090670000000955,
+          "delta_batch_step_ms": -0.06420417187500149,
+          "delta_tok_s": 0.45958923712015576,
+          "speedup": 1.002719733398301,
+          "throughput_change_pct": 0.2719733398300894
+        },
+        "4": {
+          "delta_decode_ms": -9.772642000000133,
+          "delta_batch_step_ms": -0.15269753125000207,
+          "delta_tok_s": 1.108213655706777,
+          "speedup": 1.0065254450971142,
+          "throughput_change_pct": 0.6525445097114169
+        },
+        "5": {
+          "delta_decode_ms": -276.59380899999996,
+          "delta_batch_step_ms": -4.3217782656249994,
+          "delta_tok_s": 23.88518256887599,
+          "speedup": 1.1740650622517228,
+          "throughput_change_pct": 17.40650622517228
+        },
+        "6": {
+          "delta_decode_ms": -269.4542160000001,
+          "delta_batch_step_ms": -4.210222125000001,
+          "delta_tok_s": 23.59156711339233,
+          "speedup": 1.1704840078189722,
+          "throughput_change_pct": 17.04840078189722
+        },
+        "7": {
+          "delta_decode_ms": 70.81310499999995,
+          "delta_batch_step_ms": 1.1064547656249992,
+          "delta_tok_s": -7.768184424902614,
+          "speedup": 0.9547069423266308,
+          "throughput_change_pct": -4.529305767336922
+        },
+        "8": {
+          "delta_decode_ms": 189.10506800000007,
+          "delta_batch_step_ms": 2.954766687500001,
+          "delta_tok_s": -21.53686537340434,
+          "speedup": 0.8815726779240052,
+          "throughput_change_pct": -11.842732207599482
+        }
+      },
+      "summary": {
+        "delta_decode_ms": {
+          "median": -6.940854500000114,
+          "min": -276.59380899999996,
+          "max": 189.10506800000007
+        },
+        "delta_batch_step_ms": {
+          "median": -0.10845085156250178,
+          "min": -4.3217782656249994,
+          "max": 2.954766687500001
+        },
+        "delta_tok_s": {
+          "median": 0.7839014464134664,
+          "min": -21.53686537340434,
+          "max": 23.88518256887599
+        },
+        "speedup": {
+          "median": 1.0046225892477074,
+          "min": 0.8815726779240052,
+          "max": 1.1740650622517228
+        },
+        "throughput_change_pct": {
+          "median": 0.46225892477075314,
+          "min": -11.842732207599482,
+          "max": 17.40650622517228
+        }
+      },
+      "faster_rounds": 5,
+      "free_output_by_round": {
+        "1": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "2": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "3": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "4": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "5": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "6": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "7": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "8": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        }
+      }
+    },
+    "reuse_graph vs flash_eager": {
+      "per_round": {
+        "1": {
+          "delta_decode_ms": -850.252704,
+          "delta_batch_step_ms": -13.2851985,
+          "delta_tok_s": 211.10458281807746,
+          "speedup": 2.258338073046002,
+          "throughput_change_pct": 125.83380730460019
+        },
+        "2": {
+          "delta_decode_ms": -785.9238710000001,
+          "delta_batch_step_ms": -12.280060484375001,
+          "delta_tok_s": 204.0232911457807,
+          "speedup": 2.164314537554942,
+          "throughput_change_pct": 116.4314537554942
+        },
+        "3": {
+          "delta_decode_ms": -839.572888,
+          "delta_batch_step_ms": -13.118326375,
+          "delta_tok_s": 210.0679176670836,
+          "speedup": 2.2431290496937946,
+          "throughput_change_pct": 124.31290496937946
+        },
+        "4": {
+          "delta_decode_ms": -833.8981640000001,
+          "delta_batch_step_ms": -13.029658812500001,
+          "delta_tok_s": 210.27703766150464,
+          "speedup": 2.238164912855931,
+          "throughput_change_pct": 123.81649128559312
+        },
+        "5": {
+          "delta_decode_ms": -1192.3532139999998,
+          "delta_batch_step_ms": -18.630518968749996,
+          "delta_tok_s": 243.0161789999324,
+          "speedup": 2.7709986601031726,
+          "throughput_change_pct": 177.09986601031727
+        },
+        "6": {
+          "delta_decode_ms": -1173.2499280000002,
+          "delta_batch_step_ms": -18.332030125000003,
+          "delta_tok_s": 239.91023981477633,
+          "speedup": 2.7337067522409497,
+          "throughput_change_pct": 173.37067522409498
+        },
+        "7": {
+          "delta_decode_ms": -818.4387090000001,
+          "delta_batch_step_ms": -12.788104828125002,
+          "delta_tok_s": 208.20497661741817,
+          "speedup": 2.2139567623529257,
+          "throughput_change_pct": 121.39567623529257
+        },
+        "8": {
+          "delta_decode_ms": -732.238745,
+          "delta_batch_step_ms": -11.441230390625,
+          "delta_tok_s": 197.14436466255088,
+          "speedup": 2.0840611558166033,
+          "throughput_change_pct": 108.40611558166033
+        }
+      },
+      "summary": {
+        "delta_decode_ms": {
+          "median": -836.735526,
+          "min": -1192.3532139999998,
+          "max": -732.238745
+        },
+        "delta_batch_step_ms": {
+          "median": -13.07399259375,
+          "min": -18.630518968749996,
+          "max": -11.441230390625
+        },
+        "delta_tok_s": {
+          "median": 210.17247766429412,
+          "min": 197.14436466255088,
+          "max": 243.0161789999324
+        },
+        "speedup": {
+          "median": 2.240646981274863,
+          "min": 2.0840611558166033,
+          "max": 2.7709986601031726
+        },
+        "throughput_change_pct": {
+          "median": 124.06469812748628,
+          "min": 108.40611558166033,
+          "max": 177.09986601031727
+        }
+      },
+      "faster_rounds": 8,
+      "free_output_by_round": {
+        "1": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "2": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "3": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "4": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "5": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "6": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "7": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "8": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        }
+      }
+    },
+    "reuse_eager vs flash_graph": {
+      "per_round": {
+        "1": {
+          "delta_decode_ms": 831.3112799999999,
+          "delta_batch_step_ms": 12.989238749999998,
+          "delta_tok_s": -205.55840515961347,
+          "speedup": 0.4512000655197364,
+          "throughput_change_pct": -54.87999344802637
+        },
+        "2": {
+          "delta_decode_ms": 879.005311,
+          "delta_batch_step_ms": 13.734457984375,
+          "delta_tok_s": -210.03254672360438,
+          "speedup": 0.4379843868773334,
+          "throughput_change_pct": -56.201561312266655
+        },
+        "3": {
+          "delta_decode_ms": 827.19643,
+          "delta_batch_step_ms": 12.92494421875,
+          "delta_tok_s": -205.0243768170673,
+          "speedup": 0.4524903688291647,
+          "throughput_change_pct": -54.75096311708354
+        },
+        "4": {
+          "delta_decode_ms": 813.238717,
+          "delta_batch_step_ms": 12.706854953125,
+          "delta_tok_s": -203.12227909273227,
+          "speedup": 0.4569795354592018,
+          "throughput_change_pct": -54.30204645407982
+        },
+        "5": {
+          "delta_decode_ms": 905.643927,
+          "delta_batch_step_ms": 14.150686359375,
+          "delta_tok_s": -213.50270643065892,
+          "speedup": 0.4300632863002742,
+          "throughput_change_pct": -56.993671369972574
+        },
+        "6": {
+          "delta_decode_ms": 894.4624749999999,
+          "delta_batch_step_ms": 13.975976171874999,
+          "delta_tok_s": -211.17238878334643,
+          "speedup": 0.43407251203789976,
+          "throughput_change_pct": -56.59274879621003
+        },
+        "7": {
+          "delta_decode_ms": 879.03899,
+          "delta_batch_step_ms": 13.73498421875,
+          "delta_tok_s": -210.30697995429068,
+          "speedup": 0.43775430167607754,
+          "throughput_change_pct": -56.224569832392234
+        },
+        "8": {
+          "delta_decode_ms": 913.1476700000001,
+          "delta_batch_step_ms": 14.267932343750001,
+          "delta_tok_s": -214.13748917199794,
+          "speedup": 0.4281399522405493,
+          "throughput_change_pct": -57.18600477594508
+        }
+      },
+      "summary": {
+        "delta_decode_ms": {
+          "median": 879.0221505,
+          "min": 813.238717,
+          "max": 913.1476700000001
+        },
+        "delta_batch_step_ms": {
+          "median": 13.7347211015625,
+          "min": 12.706854953125,
+          "max": 14.267932343750001
+        },
+        "delta_tok_s": {
+          "median": -210.16976333894752,
+          "min": -214.13748917199794,
+          "max": -203.12227909273227
+        },
+        "speedup": {
+          "median": 0.43786934427670543,
+          "min": 0.4281399522405493,
+          "max": 0.4569795354592018
+        },
+        "throughput_change_pct": {
+          "median": -56.21306557232944,
+          "min": -57.18600477594508,
+          "max": -54.30204645407982
+        }
+      },
+      "faster_rounds": 0,
+      "free_output_by_round": {
+        "1": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "2": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "3": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "4": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "5": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "6": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "7": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "8": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        }
+      }
+    },
+    "reuse_graph vs flash_graph": {
+      "per_round": {
+        "1": {
+          "delta_decode_ms": -7.773961999999983,
+          "delta_batch_step_ms": -0.12146815624999974,
+          "delta_tok_s": 4.309361401478441,
+          "speedup": 1.0115051352580149,
+          "throughput_change_pct": 1.1505135258014665
+        },
+        "2": {
+          "delta_decode_ms": -10.007700999999997,
+          "delta_batch_step_ms": -0.15637032812499996,
+          "delta_tok_s": 5.5406712097350805,
+          "speedup": 1.0148260056625804,
+          "throughput_change_pct": 1.4826005662580632
+        },
+        "3": {
+          "delta_decode_ms": -8.267390999999975,
+          "delta_batch_step_ms": -0.1291779843749996,
+          "delta_tok_s": 4.583951612896158,
+          "speedup": 1.0122412646527446,
+          "throughput_change_pct": 1.2241264652744555
+        },
+        "4": {
+          "delta_decode_ms": -10.886804999999981,
+          "delta_batch_step_ms": -0.1701063281249997,
+          "delta_tok_s": 6.046544913065588,
+          "speedup": 1.01616463561863,
+          "throughput_change_pct": 1.6164635618630019
+        },
+        "5": {
+          "delta_decode_ms": -10.11547799999994,
+          "delta_batch_step_ms": -0.15805434374999905,
+          "delta_tok_s": 5.628290000397499,
+          "speedup": 1.0150244891983013,
+          "throughput_change_pct": 1.5024489198301572
+        },
+        "6": {
+          "delta_decode_ms": -9.333237000000054,
+          "delta_batch_step_ms": -0.14583182812500084,
+          "delta_tok_s": 5.146283918037568,
+          "speedup": 1.0137916871938348,
+          "throughput_change_pct": 1.3791687193834612
+        },
+        "7": {
+          "delta_decode_ms": -10.212824000000069,
+          "delta_batch_step_ms": -0.15957537500000107,
+          "delta_tok_s": 5.6661810880301005,
+          "speedup": 1.0151482653755082,
+          "throughput_change_pct": 1.5148265375508174
+        },
+        "8": {
+          "delta_decode_ms": -8.196143000000006,
+          "delta_batch_step_ms": -0.1280647343750001,
+          "delta_tok_s": 4.543740863957282,
+          "speedup": 1.0121341848058287,
+          "throughput_change_pct": 1.213418480582873
+        }
+      },
+      "summary": {
+        "delta_decode_ms": {
+          "median": -9.670469000000026,
+          "min": -10.886804999999981,
+          "max": -7.773961999999983
+        },
+        "delta_batch_step_ms": {
+          "median": -0.1511010781250004,
+          "min": -0.1701063281249997,
+          "max": -0.12146815624999974
+        },
+        "delta_tok_s": {
+          "median": 5.343477563886324,
+          "min": 4.309361401478441,
+          "max": 6.046544913065588
+        },
+        "speedup": {
+          "median": 1.0143088464282077,
+          "min": 1.0115051352580149,
+          "max": 1.01616463561863
+        },
+        "throughput_change_pct": {
+          "median": 1.4308846428207622,
+          "min": 1.1505135258014665,
+          "max": 1.6164635618630019
+        }
+      },
+      "faster_rounds": 8,
+      "free_output_by_round": {
+        "1": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "2": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "3": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "4": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "5": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "6": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "7": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "8": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        }
+      }
+    },
+    "reuse_graph vs reuse_eager": {
+      "per_round": {
+        "1": {
+          "delta_decode_ms": -839.0852419999999,
+          "delta_batch_step_ms": -13.110706906249998,
+          "delta_tok_s": 209.8677665610919,
+          "speedup": 2.241810701186101,
+          "throughput_change_pct": 124.18107011861008
+        },
+        "2": {
+          "delta_decode_ms": -889.013012,
+          "delta_batch_step_ms": -13.8908283125,
+          "delta_tok_s": 215.57321793333946,
+          "speedup": 2.3170369448507384,
+          "throughput_change_pct": 131.70369448507384
+        },
+        "3": {
+          "delta_decode_ms": -835.4638209999999,
+          "delta_batch_step_ms": -13.054122203124999,
+          "delta_tok_s": 209.60832842996345,
+          "speedup": 2.2370448840092565,
+          "throughput_change_pct": 123.70448840092565
+        },
+        "4": {
+          "delta_decode_ms": -824.1255219999999,
+          "delta_batch_step_ms": -12.876961281249999,
+          "delta_tok_s": 209.16882400579786,
+          "speedup": 2.2236545769987788,
+          "throughput_change_pct": 122.36545769987792
+        },
+        "5": {
+          "delta_decode_ms": -915.7594049999999,
+          "delta_batch_step_ms": -14.308740703124998,
+          "delta_tok_s": 219.13099643105642,
+          "speedup": 2.3601747034263276,
+          "throughput_change_pct": 136.01747034263275
+        },
+        "6": {
+          "delta_decode_ms": -903.795712,
+          "delta_batch_step_ms": -14.121808,
+          "delta_tok_s": 216.318672701384,
+          "speedup": 2.3355353289574774,
+          "throughput_change_pct": 133.55353289574774
+        },
+        "7": {
+          "delta_decode_ms": -889.2518140000001,
+          "delta_batch_step_ms": -13.894559593750001,
+          "delta_tok_s": 215.97316104232078,
+          "speedup": 2.3189909533468875,
+          "throughput_change_pct": 131.8990953346888
+        },
+        "8": {
+          "delta_decode_ms": -921.3438130000001,
+          "delta_batch_step_ms": -14.395997078125001,
+          "delta_tok_s": 218.68123003595522,
+          "speedup": 2.3640264813155394,
+          "throughput_change_pct": 136.40264813155395
+        }
+      },
+      "summary": {
+        "delta_decode_ms": {
+          "median": -889.132413,
+          "min": -921.3438130000001,
+          "max": -824.1255219999999
+        },
+        "delta_batch_step_ms": {
+          "median": -13.892693953125,
+          "min": -14.395997078125001,
+          "max": -12.876961281249999
+        },
+        "delta_tok_s": {
+          "median": 215.7731894878301,
+          "min": 209.16882400579786,
+          "max": 219.13099643105642
+        },
+        "speedup": {
+          "median": 2.318013949098813,
+          "min": 2.2236545769987788,
+          "max": 2.3640264813155394
+        },
+        "throughput_change_pct": {
+          "median": 131.8013949098813,
+          "min": 122.36545769987792,
+          "max": 136.40264813155395
+        }
+      },
+      "faster_rounds": 8,
+      "free_output_by_round": {
+        "1": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "2": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "3": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "4": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "5": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "6": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "7": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        },
+        "8": {
+          "first_difference_index": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "matched_decode_tokens_per_request": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "fully_equal_sequences": 4,
+          "decode_tokens_equal": 256,
+          "decode_tokens_checked": 256
+        }
+      }
+    }
+  },
+  "graph_minus_eager_change_in_reuse_minus_flash_step_ms": {
+    "per_round": {
+      "1": 0.053023437500002046,
+      "2": -1.7671381562499988,
+      "3": -0.06497381249999812,
+      "4": -0.017408796874997634,
+      "5": 4.163723921875,
+      "6": 4.0643902968750005,
+      "7": -1.2660301406250003,
+      "8": -3.0828314218750013
+    },
+    "summary": {
+      "median": -0.041191304687497876,
+      "min": -3.0828314218750013,
+      "max": 4.163723921875
+    }
+  },
+  "measured_replays_by_graph_arm": {
+    "flash_graph": 512,
+    "reuse_graph": 512
+  },
+  "full_window_replays_by_backend": {
+    "flash": 704,
+    "reuse": 704
+  },
+  "fixed_history_by_page_seed": {
+    "239": {
+      "vs_flash_reference": {
+        "flash_eager": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 0.0,
+          "mismatches": [],
+          "vs_own_eager": {
+            "top1_equal": 256,
+            "total": 256,
+            "max_abs_logit_error": 0.0
+          }
+        },
+        "flash_graph": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 0.0,
+          "mismatches": [],
+          "vs_own_eager": {
+            "top1_equal": 256,
+            "total": 256,
+            "max_abs_logit_error": 0.0
+          }
+        },
+        "reuse_eager": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 1.21875,
+          "mismatches": []
+        },
+        "reuse_graph": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 1.21875,
+          "mismatches": [],
+          "vs_own_eager": {
+            "top1_equal": 256,
+            "total": 256,
+            "max_abs_logit_error": 0.0
+          }
+        }
+      },
+      "graph_vs_own_eager": {
+        "flash": {
+          "top1_equal": 256,
+          "total": 256
+        },
+        "reuse": {
+          "top1_equal": 256,
+          "total": 256
+        }
+      },
+      "physical_pages": [
+        [
+          8,
+          17,
+          19,
+          22,
+          5
+        ],
+        [
+          7,
+          9,
+          14,
+          2,
+          10
+        ],
+        [
+          12,
+          21,
+          16,
+          15
+        ],
+        [
+          0,
+          18,
+          11,
+          1
+        ]
+      ]
+    },
+    "613": {
+      "vs_flash_reference": {
+        "flash_eager": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 0.0,
+          "mismatches": [],
+          "vs_own_eager": {
+            "top1_equal": 256,
+            "total": 256,
+            "max_abs_logit_error": 0.0
+          }
+        },
+        "flash_graph": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 0.0,
+          "mismatches": [],
+          "vs_own_eager": {
+            "top1_equal": 256,
+            "total": 256,
+            "max_abs_logit_error": 0.0
+          }
+        },
+        "reuse_eager": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 1.21875,
+          "mismatches": []
+        },
+        "reuse_graph": {
+          "top1_equal": 256,
+          "total": 256,
+          "max_abs_logit_error": 1.21875,
+          "mismatches": [],
+          "vs_own_eager": {
+            "top1_equal": 256,
+            "total": 256,
+            "max_abs_logit_error": 0.0
+          }
+        }
+      },
+      "graph_vs_own_eager": {
+        "flash": {
+          "top1_equal": 256,
+          "total": 256
+        },
+        "reuse": {
+          "top1_equal": 256,
+          "total": 256
+        }
+      },
+      "physical_pages": [
+        [
+          10,
+          2,
+          18,
+          20,
+          17
+        ],
+        [
+          13,
+          22,
+          1,
+          5,
+          7
+        ],
+        [
+          6,
+          23,
+          12,
+          11
+        ],
+        [
+          9,
+          21,
+          0,
+          15
+        ]
+      ]
+    }
+  },
+  "previous_eager": {
+    "historical_uuid": "GPU-4a162cf8-b89c-c762-3ead-a0646cf6b020",
+    "same_physical_gpu": false,
+    "independent_windows": {
+      "flash_eager": {
+        "historical": {
+          "decode_ms": {
+            "median": 1484.3073325,
+            "min": 1477.838201,
+            "max": 1522.178676
+          },
+          "batch_step_ms": {
+            "median": 23.1923020703125,
+            "min": 23.091221890625,
+            "max": 23.7840418125
+          },
+          "tok_s": {
+            "median": 172.47108572600916,
+            "min": 168.17999360805655,
+            "max": 173.22599986031895
+          }
+        },
+        "current": {
+          "decode_ms": {
+            "median": 1511.168472,
+            "min": 1407.697635,
+            "max": 1865.619231
+          },
+          "batch_step_ms": {
+            "median": 23.612007375,
+            "min": 21.995275546875,
+            "max": 29.150300484375
+          },
+          "tok_s": {
+            "median": 169.40639137538895,
+            "min": 137.21985480540965,
+            "max": 181.85723527197658
+          }
+        },
+        "difference_of_window_medians_tok_s": -3.064694350620215
+      },
+      "reuse_eager": {
+        "historical": {
+          "decode_ms": {
+            "median": 1568.383946,
+            "min": 1552.580683,
+            "max": 1576.818958
+          },
+          "batch_step_ms": {
+            "median": 24.50599915625,
+            "min": 24.259073171875,
+            "max": 24.63779621875
+          },
+          "tok_s": {
+            "median": 163.22561630219724,
+            "min": 162.3521829828228,
+            "max": 164.88676099289071
+          }
+        },
+        "current": {
+          "decode_ms": {
+            "median": 1563.7328705,
+            "min": 1497.620753,
+            "max": 1596.802703
+          },
+          "batch_step_ms": {
+            "median": 24.4333261015625,
+            "min": 23.400324265625,
+            "max": 24.950042234375
+          },
+          "tok_s": {
+            "median": 163.71083171445332,
+            "min": 160.32036989857224,
+            "max": 170.93780216866426
+          }
+        },
+        "difference_of_window_medians_tok_s": 0.4852154122560819
+      }
+    }
+  }
+}

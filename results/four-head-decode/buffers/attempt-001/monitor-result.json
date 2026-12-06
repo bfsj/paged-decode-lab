@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "/data/optics/JD/SN/dot-reuse-ftnn3HNT/run_study.py",
+    "--model",
+    "/data/optics/JD/SN/models/Qwen3-4B"
+  ],
+  "device": 0,
+  "cwd": "/data/optics/JD/SN/dot-reuse-ftnn3HNT/attempt-001",
+  "start": 1796400630.033609,
+  "ok": true,
+  "uuid": "GPU-4a162cf8-b89c-c762-3ead-a0646cf6b020",
+  "process_group": 2815475,
+  "exit": 0,
+  "end": 1796400714.3902354
+}

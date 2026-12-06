@@ -2,6 +2,10 @@
 
 在生成下一个 token 时，Triton 内核沿请求的页表读取 K/V，按有效长度计算分组查询注意力（GQA）。仓库提供串行遍历和分块并行两种实现，与连续存储的 FlashAttention、分页 FlashAttention 和先收集 K/V 再计算的路径对照。[算子实现](paged_decode.py) · [单层基准](benchmark.py)
 
+## 四个查询头的整模型 decode
+
+在 Qwen3-4B 的 36 层接入四头 Triton `tl.dot`，沿页表读取 K/V，分别测量临时缓冲复用、原生与 Triton 同时开启 CUDA Graph、分段长度与当前词写页。RTX 4090、BF16、batch 4，每条请求在首 token 后自由生成 64 步。在两组约 1K 的固定输入上，256-token 分段融合写页相对同轮较快的原生分页 Flash，整模型吞吐差的八轮中位数分别为 **+1.99% 和 +2.15%**。分段 128 时融合的收益随输入变化。[逐轮数据、正确性与复算入口](results/four-head-decode/README.md)
+
 ## 单层基准
 
 在 RTX 4090 上，batch 4、最长上下文 1,024 时，每次单层 decode attention 的八轮中位数如下。每轮对同一组输入分别执行五条路径，每条路径调用 512 次。

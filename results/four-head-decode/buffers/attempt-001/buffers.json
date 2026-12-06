@@ -1,0 +1,208 @@
+{
+  "single_cuda_stream": 0,
+  "buffers": [
+    {
+      "key": "(device(type='cuda', index=0), torch.bfloat16, 4, 32, 128, 10)",
+      "data_ptrs": [
+        140437711425024,
+        140437711430144,
+        140437711581696,
+        140437711507968
+      ],
+      "sizes_bytes": [
+        5120,
+        5120,
+        655360,
+        32768
+      ]
+    }
+  ],
+  "visits": [
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 0,
+      "resident_after": 0
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 0,
+      "resident_after": 0
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 0,
+      "resident_after": 0
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 0,
+      "resident_after": 0
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 0,
+      "resident_after": 0
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 0,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "reuse",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "dot",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    },
+    {
+      "arm": "flash",
+      "layer_calls": 2304,
+      "resident_before": 1,
+      "resident_after": 1
+    }
+  ]
+}

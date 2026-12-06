@@ -1,0 +1,283 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "mask": "GPU-4a162cf8-b89c-c762-3ead-a0646cf6b020",
+  "kv_source": "synthetic BF16; 36 disjoint layer slices; same order each arm; actual sequence lengths and seed 239",
+  "work_scope": "already-populated KV, attention only, one full 36-layer walk in each captured graph",
+  "kv_allocated_bytes": 905969664,
+  "replays_per_sample": 16,
+  "free_bytes_before_allocation": 24797446144,
+  "tile_tokens": 32,
+  "layers": 36,
+  "phases": {
+    "anchor-first": {
+      "lengths": [
+        1025,
+        988,
+        951,
+        914
+      ],
+      "page_table": [
+        [
+          8,
+          17,
+          19,
+          22,
+          5
+        ],
+        [
+          7,
+          9,
+          14,
+          2,
+          -1
+        ],
+        [
+          12,
+          21,
+          16,
+          15,
+          -1
+        ],
+        [
+          0,
+          18,
+          11,
+          1,
+          -1
+        ]
+      ],
+      "unique_layer_KV_tensors": 36,
+      "valid_kv_bytes_per_layer": 15884288,
+      "max_abs_vs_fp64_36_layers": {
+        "flash": 0.0010897348201989177,
+        "span64": 0.0010638045352556746,
+        "span128": 0.0009856563633671156,
+        "span256": 0.0009856563633671156
+      },
+      "per_arm_median_us": {
+        "flash": 25.78830553425683,
+        "span64": 20.770361026128136,
+        "span128": 20.449527435832554,
+        "span256": 20.14280607302984
+      },
+      "paired": {
+        "flash minus span128": {
+          "median_us": 5.339360899395414,
+          "min_us": 5.333445138401455,
+          "max_us": 5.813444654146831,
+          "faster": 0
+        },
+        "span64 minus span128": {
+          "median_us": 0.32375090652042005,
+          "min_us": 0.3128879600101051,
+          "max_us": 0.364555252922905,
+          "faster": 0
+        },
+        "span64 minus flash": {
+          "median_us": -5.020110971397825,
+          "min_us": -5.448889401223926,
+          "max_us": -5.002665850851269,
+          "faster": 8
+        },
+        "span128 minus flash": {
+          "median_us": -5.339360899395414,
+          "min_us": -5.813444654146831,
+          "max_us": -5.333445138401455,
+          "faster": 8
+        },
+        "span256 minus span128": {
+          "median_us": -0.30755499998728375,
+          "min_us": -0.31810998916625977,
+          "max_us": -0.3004438347286644,
+          "faster": 8
+        },
+        "span256 minus flash": {
+          "median_us": -5.648165941238403,
+          "min_us": -6.131554643313091,
+          "max_us": -5.636223488383823,
+          "faster": 8
+        }
+      }
+    },
+    "anchor-last": {
+      "lengths": [
+        1088,
+        1051,
+        1014,
+        977
+      ],
+      "page_table": [
+        [
+          8,
+          17,
+          19,
+          22,
+          5
+        ],
+        [
+          7,
+          9,
+          14,
+          2,
+          10
+        ],
+        [
+          12,
+          21,
+          16,
+          15,
+          -1
+        ],
+        [
+          0,
+          18,
+          11,
+          1,
+          -1
+        ]
+      ],
+      "unique_layer_KV_tensors": 36,
+      "valid_kv_bytes_per_layer": 16916480,
+      "max_abs_vs_fp64_36_layers": {
+        "flash": 0.0010217129029235772,
+        "span64": 0.000962307566917564,
+        "span128": 0.0010440326942636191,
+        "span256": 0.0010440326942636191
+      },
+      "per_arm_median_us": {
+        "flash": 26.876444617907204,
+        "span64": 22.37688832812839,
+        "span128": 21.47911075088713,
+        "span256": 21.186666356192696
+      },
+      "paired": {
+        "flash minus span128": {
+          "median_us": 5.3958056701554185,
+          "min_us": 5.356945925288731,
+          "max_us": 5.415110124482048,
+          "faster": 0
+        },
+        "span64 minus span128": {
+          "median_us": 0.8970283799701271,
+          "min_us": 0.8853326241175346,
+          "max_us": 0.9132226308186837,
+          "faster": 0
+        },
+        "span64 minus flash": {
+          "median_us": -4.499556289778814,
+          "min_us": -4.508444004588654,
+          "max_us": -4.465778668721519,
+          "faster": 8
+        },
+        "span128 minus flash": {
+          "median_us": -5.3958056701554185,
+          "min_us": -5.415110124482048,
+          "max_us": -5.356945925288731,
+          "faster": 8
+        },
+        "span256 minus span128": {
+          "median_us": -0.29169354173872186,
+          "min_us": -0.3070549832450027,
+          "max_us": -0.2826667494244042,
+          "faster": 8
+        },
+        "span256 minus flash": {
+          "median_us": -5.691082941161261,
+          "min_us": -5.69955507914225,
+          "max_us": -5.664000908533733,
+          "faster": 8
+        }
+      }
+    },
+    "adjacent-first": {
+      "lengths": [
+        1089,
+        1009,
+        974,
+        937
+      ],
+      "page_table": [
+        [
+          8,
+          17,
+          19,
+          22,
+          5
+        ],
+        [
+          7,
+          9,
+          14,
+          2,
+          -1
+        ],
+        [
+          12,
+          21,
+          16,
+          15,
+          -1
+        ],
+        [
+          18,
+          11,
+          1,
+          20,
+          -1
+        ]
+      ],
+      "unique_layer_KV_tensors": 36,
+      "valid_kv_bytes_per_layer": 16420864,
+      "max_abs_vs_fp64_36_layers": {
+        "flash": 0.0009598333989599972,
+        "span64": 0.0009598333989599972,
+        "span128": 0.001090098091576952,
+        "span256": 0.001090098091576952
+      },
+      "per_arm_median_us": {
+        "flash": 26.510222090615166,
+        "span64": 21.85777740346061,
+        "span128": 20.992888344658745,
+        "span256": 20.688888927300773
+      },
+      "paired": {
+        "flash minus span128": {
+          "median_us": 5.518000986840988,
+          "min_us": 5.511000752449036,
+          "max_us": 5.525334013832939,
+          "faster": 0
+        },
+        "span64 minus span128": {
+          "median_us": 0.864889058801861,
+          "min_us": 0.8573896355099144,
+          "max_us": 0.8726119995117188,
+          "faster": 0
+        },
+        "span64 minus flash": {
+          "median_us": -4.653916590743595,
+          "min_us": -4.659556680255463,
+          "max_us": -4.650667309761047,
+          "faster": 8
+        },
+        "span128 minus flash": {
+          "median_us": -5.518000986840988,
+          "min_us": -5.525334013832939,
+          "max_us": -5.511000752449036,
+          "faster": 8
+        },
+        "span256 minus span128": {
+          "median_us": -0.30411117606692883,
+          "min_us": -0.3070549832450027,
+          "max_us": -0.300443834728668,
+          "faster": 8
+        },
+        "span256 minus flash": {
+          "median_us": -5.821999576356674,
+          "min_us": -5.829334259033203,
+          "max_us": -5.818055735694038,
+          "faster": 8
+        }
+      }
+    }
+  }
+}

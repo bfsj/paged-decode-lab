@@ -1,0 +1,68 @@
+{
+  "flash": {
+    "layer": {
+      "host_range_us": 62.125,
+      "host_kernel_launch_apis_us": 10.538,
+      "host_all_cuda_apis_us": 10.538,
+      "main_us": 24.288,
+      "merge_us": 2.912,
+      "other_kernel_sum_us": 0.0,
+      "gpu_kernel_active_us": 27.1995,
+      "gpu_kernel_span_us": 27.808,
+      "windows": 288
+    },
+    "step": {
+      "host_step_ms": 29.490551,
+      "attention_host_ranges_ms": 2.2653485,
+      "attention_main_ms": 0.8733495,
+      "attention_merge_ms": 0.104322,
+      "step_kernel_active_ms": 10.625631,
+      "step_kernel_sum_ms": 10.625631,
+      "windows": 8
+    }
+  },
+  "dot": {
+    "layer": {
+      "host_range_us": 122.2975,
+      "host_kernel_launch_apis_us": 10.3655,
+      "host_all_cuda_apis_us": 10.3655,
+      "main_us": 19.488,
+      "merge_us": 1.536,
+      "other_kernel_sum_us": 0.0,
+      "gpu_kernel_active_us": 21.024,
+      "gpu_kernel_span_us": 26.7365,
+      "windows": 288
+    },
+    "step": {
+      "host_step_ms": 31.940796,
+      "attention_host_ranges_ms": 4.447699,
+      "attention_main_ms": 0.702177,
+      "attention_merge_ms": 0.0549785,
+      "step_kernel_active_ms": 10.421519499999999,
+      "step_kernel_sum_ms": 10.421519499999999,
+      "windows": 8
+    }
+  },
+  "reuse": {
+    "layer": {
+      "host_range_us": 89.46000000000001,
+      "host_kernel_launch_apis_us": 9.6705,
+      "host_all_cuda_apis_us": 9.6705,
+      "main_us": 19.4725,
+      "merge_us": 1.504,
+      "other_kernel_sum_us": 0.0,
+      "gpu_kernel_active_us": 20.992,
+      "gpu_kernel_span_us": 26.223999999999997,
+      "windows": 288
+    },
+    "step": {
+      "host_step_ms": 30.691803999999998,
+      "attention_host_ranges_ms": 3.2528354999999998,
+      "attention_main_ms": 0.7020025,
+      "attention_merge_ms": 0.054371,
+      "step_kernel_active_ms": 10.4484195,
+      "step_kernel_sum_ms": 10.4484195,
+      "windows": 8
+    }
+  }
+}

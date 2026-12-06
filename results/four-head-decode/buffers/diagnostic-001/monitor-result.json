@@ -1,0 +1,28 @@
+{
+  "command": [
+    "nsys",
+    "profile",
+    "--trace=cuda,nvtx",
+    "--sample=none",
+    "--cpuctxsw=none",
+    "--capture-range=cudaProfilerApi",
+    "--capture-range-end=stop",
+    "--output=decode",
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "/data/optics/JD/SN/dot-reuse-ftnn3HNT/run_study.py",
+    "--model",
+    "/data/optics/JD/SN/models/Qwen3-4B",
+    "--profile-only",
+    "--prompts",
+    "/data/optics/JD/SN/dot-reuse-ftnn3HNT/attempt-001/independent-prompts.json"
+  ],
+  "device": 0,
+  "cwd": "/data/optics/JD/SN/dot-reuse-ftnn3HNT/diagnostic-001",
+  "start": 1796400715.6660328,
+  "ok": true,
+  "uuid": "GPU-4a162cf8-b89c-c762-3ead-a0646cf6b020",
+  "process_group": 2816769,
+  "exit": 0,
+  "end": 1796400753.160759
+}

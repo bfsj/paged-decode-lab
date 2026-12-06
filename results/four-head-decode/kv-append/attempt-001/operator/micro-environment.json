@@ -1,0 +1,18 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "visible_devices": "GPU-4a162cf8-b89c-c762-3ead-a0646cf6b020",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "triton": "3.6.0",
+    "flash-attn": "2.8.3.post1"
+  },
+  "dtype": "bfloat16",
+  "batch": 4,
+  "page": 256,
+  "pool_pages": 24,
+  "width": 5,
+  "query_heads": 32,
+  "kv_heads": 8,
+  "head_dim": 128
+}

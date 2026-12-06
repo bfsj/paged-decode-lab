@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "flash",
+    "span64",
+    "span128",
+    "span256",
+    "flashappend",
+    "fused64",
+    "fused128",
+    "fused256"
+  ],
+  "replays_per_arm": 704,
+  "stable_addresses": true
+}
