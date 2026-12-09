@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "../test_beam_attention.py"
+  ],
+  "device": 1,
+  "cwd": "/data/optics/JD/SN/beam-kernel-e9gdo5C6/w02",
+  "start": 1796212728.659091,
+  "ok": true,
+  "uuid": "GPU-525e2e74-7f40-caf7-ad9f-bf067ed324b4",
+  "process_group": 1936327,
+  "exit": 0,
+  "end": 1796212829.583873
+}

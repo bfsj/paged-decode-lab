@@ -1,0 +1,6 @@
+complete W=8 prefix=256
+complete W=8 prefix=1024
+complete W=8 prefix=2048
+complete W=32 prefix=256
+complete W=32 prefix=1024
+complete W=32 prefix=2048

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "../beam_micro.py"
+  ],
+  "device": 1,
+  "cwd": "/data/optics/JD/SN/beam-micro-3Q59UQbK/window",
+  "start": 1796212841.100107,
+  "ok": true,
+  "uuid": "GPU-525e2e74-7f40-caf7-ad9f-bf067ed324b4",
+  "process_group": 1938912,
+  "exit": 0,
+  "end": 1796212882.1876628
+}

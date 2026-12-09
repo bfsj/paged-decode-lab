@@ -6,6 +6,12 @@
 
 在 Qwen3-4B 的 36 层接入四头 Triton `tl.dot`，沿页表读取 K/V，分别测量临时缓冲复用、原生与 Triton 同时开启 CUDA Graph、分段长度与当前词写页。RTX 4090、BF16、batch 4，每条请求在首 token 后自由生成 64 步。在两组约 1K 的固定输入上，256-token 分段融合写页相对同轮较快的原生分页 Flash，整模型吞吐差的八轮中位数分别为 **+1.99% 和 +2.15%**。分段 128 时融合的收益随输入变化。[逐轮数据、正确性与复算入口](results/four-head-decode/README.md)
 
+## Beam Search 的共享前缀
+
+同一段长输入分出多个短候选后，分别测量共享前缀存储、四头 dot、跨候选合并计算。Qwen3-4B BF16、2,048 个输入 token、32 个候选、搜索深度 4，固定单头实现，共享存储相对私有副本的整请求墙钟每轮省时中位数为 11.08 ms。另一组固定共享布局的八轮对照中，从逐 Beam dot 改为跨四 Beam dot 又节省 1.22 ms；在 1,024 × 32 上这一步的中位差为 +0.05 ms。两种 dot 在所有档位的有序候选一致，最大档与 dense Flash 的最终候选集合重合 31/32。两组实验各有独立配对基线。[存储布局实验](results/4090-beam/README.md) · [整模型三臂对照](results/four-head-decode/beam-search/README.md)
+
+从仓库根目录执行 `python -B verify_beam.py` 即可用标准库复算两组归档。
+
 ## 单层基准
 
 在 RTX 4090 上，batch 4、最长上下文 1,024 时，每次单层 decode attention 的八轮中位数如下。每轮对同一组输入分别执行五条路径，每条路径调用 512 次。

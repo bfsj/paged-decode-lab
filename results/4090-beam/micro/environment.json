@@ -1,0 +1,65 @@
+{
+  "host": "quserver",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "uuid": "GPU-525e2e74-7f40-caf7-ad9f-bf067ed324b4",
+  "python": "3.11.16",
+  "torch": "2.11.0+cu128",
+  "triton": "3.6.0",
+  "cuda": "12.8",
+  "dtype": "bfloat16",
+  "q_heads": 32,
+  "kv_heads": 8,
+  "head_dim": 128,
+  "beam_widths": [
+    8,
+    32
+  ],
+  "prefix_lengths": [
+    256,
+    1024,
+    2048
+  ],
+  "suffix_length": 3,
+  "warmup_calls": 4,
+  "warmup_graph_replays": 3,
+  "operations_per_graph": 8,
+  "timing_replays": 32,
+  "rounds": 8,
+  "orders": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ]
+  ],
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "../beam_micro.py"
+  ],
+  "sources": {
+    "beam_micro.py": "fb43ab7a4f6fbc958ff4a55c6234d6276d230961f50dc127045b358ebd608ec0",
+    "beam_attention.py": "107032ba5246cb0d80437859c065d324631b35ae961062ecb6515a34eb4b114e",
+    "paged_decode.py": "cbc572425f189cda9b717454add4e1c07ce76bc9d321b9e99e85f00f729b94b3",
+    "gpu_watch.py": "1f071b484d10cdaf563e084ddc46cacb9181fa75a476e38bff2d89bef3f2146d"
+  }
+}

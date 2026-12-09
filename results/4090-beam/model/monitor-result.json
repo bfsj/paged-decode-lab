@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/home/optics/miniforge3/envs/JD_Pro/bin/python",
+    "-Bs",
+    "../beam_search_study.py",
+    "--model",
+    "/data/optics/JD/SN/models/Qwen3-4B"
+  ],
+  "device": 2,
+  "cwd": "/data/optics/JD/SN/beammodel-tnyk6hAl/model",
+  "start": 1796212776.9457994,
+  "ok": true,
+  "uuid": "GPU-f9c9454d-bdce-8faf-9c99-fe5c87f58e99",
+  "process_group": 1937323,
+  "exit": 0,
+  "end": 1796212856.3480988
+}
